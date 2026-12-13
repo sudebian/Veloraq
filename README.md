@@ -55,7 +55,7 @@ cargo test --locked --manifest-path src-tauri/Cargo.toml
 ### CLI
 
 ```sh
-echo '{"name":"Ada"}' | pnpm cli json.format
+echo '{"name":"Sude"}' | pnpm cli json.format
 pnpm cli json.typescript --file input.json --json
 pnpm cli --workflow examples/json-to-typescript.json --file input.json
 pnpm cli --list
@@ -68,7 +68,7 @@ PowerShell: `Get-Content input.json -Raw | pnpm cli json.format`. Redirect stdou
 
 ```ts
 import { execute, detect } from './dist-sdk/sdk/index.js';
-const input = '{"name":"Ada"}';
+const input = '{"name":"Sude"}';
 console.log(detect(input)); // json
 console.log(await execute('json.typescript', input));
 ```
