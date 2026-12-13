@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="66" viewBox="0 0 294 66">
+  <title>Download Veloraq for Windows</title>
+  <rect x="1" y="1" width="292" height="64" rx="13" fill="#101712" stroke="#354838"/>
+  <g transform="translate(12 12) scale(.65625)">
+    <rect width="64" height="64" rx="18" fill="#b8f590"/>
+    <path d="m14 19 12 27h10l14-27H38l-7 16-6-16Z" fill="#17251b"/>
+    <path d="m40 43 8 6" stroke="#17251b" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="68" y="29" fill="#b8f590" font-size="10" font-weight="500" font-family="Arial,sans-serif" letter-spacing="1.4">VELORAQ</text>
+  <text x="68" y="46" fill="#f1f7ee" font-size="15" font-weight="600" font-family="Arial,sans-serif">Download for Windows</text>
+  <path d="M267 23v14m-5-5 5 5 5-5m-12 9h14" stroke="#b8f590" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
