@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "description": "Repository-local example registry. No hosted registry, download, signature, or verified-publisher service is implied.",
+  "plugins": [
+    {
+      "id": "examples.clean-lines",
+      "version": "1.0.0",
+      "category": "text",
+      "manifest": "../clean-lines/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "examples.clean-lines",
+  "name": "Clean lines",
+  "version": "1.0.0",
+  "engine": "1",
+  "description": "Trim whitespace and remove duplicate lines. Entirely local.",
+  "permissions": ["transform"],
+  "actions": [
+    {
+      "id": "clean",
+      "name": "Clean & deduplicate",
+      "steps": [{ "action": "text.trim" }, { "action": "text.unique" }]
+    }
+  ]
+}
