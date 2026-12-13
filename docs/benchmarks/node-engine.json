@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13T17:06:51.248Z",
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.22.1",
+  "actionCount": 40,
+  "operation": "json.format",
+  "inputCharacters": 222781,
+  "iterations": 25,
+  "medianMs": 2.2758999999999787,
+  "p95Ms": 3.3057999999999765,
+  "scope": "In-process Node engine only. Not desktop startup, idle memory, or UI latency."
+}

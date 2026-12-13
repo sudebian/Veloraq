@@ -1,0 +1,7 @@
+# License inventory review
+
+The local locked inventory was inspected on 13 December 2026 after dependency updates. No unknown license identifier was reported by the inventory script. Observed families include MIT, Apache-2.0, ISC, BSD-2/3-Clause, BlueOak-1.0.0, BSL-1.0, Zlib, Unicode-3.0, CC0, Unlicense/MIT, Python-2.0, CC-BY-4.0, and MPL-2.0, including dual/multiple-license expressions. No GPL-only or AGPL-only identifier was observed in these installed records.
+
+The project's MIT license does not relicense third-party components. Preserve attribution, copyright, license, and NOTICE files. MPL-2.0 source files retain their own license and source-availability obligations; upstream crate sources can be obtained from crates.io by the exact crate name/version in Cargo.lock. CC-BY-4.0 data needs attribution. The generated NOTICES.md preserves available text; repository source and lockfiles identify exact versions. No third-party source changes were made.
+
+The script filters npm packages against pnpm-lock.yaml and Rust crates against src-tauri/Cargo.lock; unrelated local cargo-audit tooling and stale package-cache versions are excluded. Some target-specific packages/crates are not downloaded on Windows, and package root notice discovery is not a substitute for reviewing bundled subcomponents. Repeat inventory/review on each target before release and include covered source/attribution as required. This is a technical license inventory review, not legal clearance or a blanket compatibility guarantee.

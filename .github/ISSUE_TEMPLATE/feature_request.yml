@@ -1,0 +1,21 @@
+name: Feature request
+description: Describe a useful workflow and its constraints
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Desired behavior and a concrete input/output example
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Privacy, file safety, accessibility, and platform constraints
+      description: Mention any new permissions or external service requirements.

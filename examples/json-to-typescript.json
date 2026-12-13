@@ -1,0 +1,5 @@
+{
+  "id": "json-to-typescript",
+  "name": "JSON to TypeScript",
+  "steps": [{ "action": "json.format" }, { "action": "json.typescript", "when": "json" }]
+}

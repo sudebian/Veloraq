@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-13T16:58:59.674Z",
+  "name": "Veloraq",
+  "provisional": true,
+  "uniquenessVerified": false,
+  "results": [
+    {
+      "service": "github",
+      "url": "https://api.github.com/search/repositories?q=veloraq+in:name&per_page=5",
+      "status": 200,
+      "totalCount": 2,
+      "message": "2 repository search results"
+    },
+    {
+      "service": "npm",
+      "url": "https://registry.npmjs.org/veloraq",
+      "status": 404,
+      "message": "Exact package not found at time of check"
+    },
+    {
+      "service": "crates",
+      "url": "https://crates.io/api/v1/crates/veloraq",
+      "status": 404,
+      "message": "Exact package not found at time of check"
+    }
+  ]
+}

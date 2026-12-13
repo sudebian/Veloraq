@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible problem using non-sensitive data
+labels: [bug, needs-reproduction]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private clipboard content, API keys, documents, or security exploit details. Security reports follow SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Veloraq version and surface
+      placeholder: 0.1.0 desktop / web / CLI
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: OS, browser/WebView, and desktop environment
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and synthetic input
+      description: Include the action ID and the smallest safe reproduction.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
