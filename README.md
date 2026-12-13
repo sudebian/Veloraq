@@ -16,7 +16,8 @@ Tools for formatting code, editing text, and processing files on your computer. 
 - Manual clipboard history, disabled by default, with search, project groups, favorites, and retention settings. Common password and key patterns are excluded.
 - Snippets, activity metadata, English/Turkish, light/dark/system appearance.
 - File checksums, image resize/PNG/JPEG/WebP export, QR generation/reading, renamed copies of multiple files.
-  ## Why Veloraq?
+
+## Why Veloraq?
 
 I wanted a simpler way to handle small, repetitive tasks without constantly switching between websites and applications.
 
