@@ -31,7 +31,7 @@
     "fast-xml-parser": "^5.3.4",
     "jsqr": "^1.4.0",
     "lucide-react": "^0.468.0",
-    "marked": "^17.0.1",
+    "marked": "^18.4.1",
     "papaparse": "^5.5.3",
     "prettier": "^3.7.4",
     "qrcode": "^1.5.4",
