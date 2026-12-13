@@ -27,7 +27,7 @@
     "@tauri-apps/plugin-clipboard-manager": "^2.3.0",
     "@tauri-apps/plugin-global-shortcut": "^2.3.0",
     "cronstrue": "^3.9.0",
-    "diff": "^8.0.2",
+    "diff": "^9.0.0",
     "fast-xml-parser": "^5.3.4",
     "jsqr": "^1.4.0",
     "lucide-react": "^0.468.0",
