@@ -30,7 +30,7 @@
     "diff": "^8.0.2",
     "fast-xml-parser": "^5.3.4",
     "jsqr": "^1.4.0",
-    "lucide-react": "^0.468.0",
+    "lucide-react": "^1.89.0",
     "marked": "^17.0.1",
     "papaparse": "^5.5.3",
     "prettier": "^3.7.4",
