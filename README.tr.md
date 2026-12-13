@@ -22,7 +22,6 @@ Günlük işlerimi yaparken sürekli farklı web siteleri ve uygulamalar arasın
 
 Veloraq, bu küçük ama sık kullanılan işlemleri hızlı, gizlilik odaklı ve özelleştirilebilir tek bir çalışma alanında birleştirme fikrinden doğdu.
 
-
 ## Kurulum ve hızlı başlangıç
 
 Node.js 24 ve pnpm 11.9.0 gerekir.

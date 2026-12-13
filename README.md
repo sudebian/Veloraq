@@ -23,7 +23,6 @@ I wanted a simpler way to handle small, repetitive tasks without constantly swit
 
 Veloraq is my attempt to bring those everyday actions into one fast, private, and customizable workspace.
 
-
 ## Install and quick start
 
 Requires Node.js 24 and pnpm 11.9.0. Use the committed lockfile.
@@ -95,6 +94,7 @@ Windows, macOS, and Linux are targeted by Tauri and the CI matrix. Only explicit
 [Architecture](ARCHITECTURE.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Support](SUPPORT.md) · [Release guide](docs/RELEASING.md)
 
 The shared TypeScript engine powers UI workers, SDK, and CLI. Rust owns SQLite and OS integrations. No background clipboard polling runs. Clipboard entries and snippets are stored locally without encryption; use OS disk encryption and avoid storing secrets. See the threat model for limits of heuristic secret detection.
+
 ## Download
 
 <p align="center">
