@@ -1,5 +1,5 @@
 import { execute, detect, runWorkflow } from '../sdk';
-const input = '{"name":"Ada","active":true}';
+const input = '{"name":"Sude","active":true}';
 console.log(detect(input));
 console.log(await execute('json.format', input));
 console.log(
