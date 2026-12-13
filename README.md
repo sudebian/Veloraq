@@ -23,7 +23,6 @@ I wanted a simpler way to handle small, repetitive tasks without constantly swit
 
 Veloraq is my attempt to bring those everyday actions into one fast, private, and customizable workspace.
 
-Built and maintained by [sudebian](https://github.com/sudebian).
 
 ## Install and quick start
 
