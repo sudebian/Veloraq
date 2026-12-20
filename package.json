@@ -45,7 +45,7 @@
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.57.0",
     "@tailwindcss/vite": "^4.1.18",
-    "@tauri-apps/cli": "^2.9.6",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/node": "^24.10.4",
     "@types/papaparse": "^5.3.16",
     "@types/qrcode": "^1.5.6",
